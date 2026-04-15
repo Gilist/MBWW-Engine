@@ -1,0 +1,24 @@
+# MBWW Watch Tracker — Python dependencies
+# Pin minor versions for reproducible builds; update deliberately.
+
+# ── Database ──────────────────────────────────────────────────────────────────
+psycopg2-binary==2.9.11       # PostgreSQL adapter (binary wheel, no libpq needed)
+
+# ── HTTP / scraping ───────────────────────────────────────────────────────────
+requests==2.32.3              # HTTP client for Shopify /products.json
+beautifulsoup4==4.12.3        # HTML parsing (used in Playwright fallback cleanup)
+playwright==1.44.0            # JS-heavy site fallback (headless Chromium)
+                              # After install run: playwright install chromium
+
+# ── Reddit ────────────────────────────────────────────────────────────────────
+praw==7.7.1                   # Python Reddit API Wrapper (official OAuth2 client)
+
+# ── Email ─────────────────────────────────────────────────────────────────────
+resend==2.3.0                 # Resend email API client
+
+# ── Web framework (Vercel WSGI) ───────────────────────────────────────────────
+flask==3.0.3                  # WSGI entrypoint for Vercel Python runtime
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1          # Load .env file for local development
+urllib3==2.2.1                # Required by requests (pinned for security)

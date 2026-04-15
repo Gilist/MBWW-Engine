@@ -1,0 +1,14 @@
+{
+  "version": 2,
+
+  "crons": [
+    {
+      "path": "/api/cron/scrape",
+      "schedule": "0 8 * * *"
+    }
+  ],
+
+  "env": {
+    "PYTHONUNBUFFERED": "1"
+  }
+}
